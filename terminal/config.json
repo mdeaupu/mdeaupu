@@ -1,0 +1,21 @@
+{
+  "username": "mdeaupu",
+  "displayName": "mdeaupu@dev",
+  "focus": "AI & Software Engineering",
+  "env": "Windows · Docker · Git",
+  "coreStack": "TypeScript · Python · PHP",
+  "exploring": "Go · C++",
+  "status": "Final-Year Informatics Engineering Student",
+  "nowBuilding": "mishel — AI coding agent CLI w/ Docker sandbox & diff approval",
+  "theme": {
+    "bg": "#0d1117",
+    "bar": "#161b22",
+    "border": "#30363d",
+    "blue": "#58a6ff",
+    "olive": "#3fb950",
+    "purple": "#bc8cff",
+    "orange": "#d29922",
+    "cream": "#e6edf3",
+    "muted": "#8b949e"
+  }
+}
