@@ -98,34 +98,34 @@
       <rect x="0" y="0" width="744" height="8" rx="4"/>
     </clipPath>
     <rect x="0" y="0" width="744" height="8" rx="4" fill="#161b22"/>
-    <g clip-path="url(#lang-clip)"><rect x="0.0" y="0" width="623.5" height="8" fill="#bc8cff"/><rect x="623.5" y="0" width="79.6" height="8" fill="#58a6ff"/><rect x="703.1" y="0" width="26.0" height="8" fill="#3fb950"/><rect x="729.1" y="0" width="14.9" height="8" fill="#e5c07b"/></g>
+    <g clip-path="url(#lang-clip)"><rect x="0.0" y="0" width="612.3" height="8" fill="#bc8cff"/><rect x="612.3" y="0" width="78.1" height="8" fill="#58a6ff"/><rect x="690.4" y="0" width="28.3" height="8" fill="#e5c07b"/><rect x="718.7" y="0" width="25.3" height="8" fill="#3fb950"/></g>
     
         <g transform="translate(0, 26)">
           <circle cx="5" cy="-4" r="4" fill="#bc8cff"/>
           <text x="14" y="0" class="mono" style="font-size:12px;">
             <tspan class="val" font-weight="700">PHP</tspan>
-            <tspan class="muted"> 83.8%</tspan>
+            <tspan class="muted"> 82.3%</tspan>
           </text>
         </g>
         <g transform="translate(148, 26)">
           <circle cx="5" cy="-4" r="4" fill="#58a6ff"/>
           <text x="14" y="0" class="mono" style="font-size:12px;">
             <tspan class="val" font-weight="700">TypeScript</tspan>
-            <tspan class="muted"> 10.7%</tspan>
+            <tspan class="muted"> 10.5%</tspan>
           </text>
         </g>
         <g transform="translate(296, 26)">
-          <circle cx="5" cy="-4" r="4" fill="#3fb950"/>
-          <text x="14" y="0" class="mono" style="font-size:12px;">
-            <tspan class="val" font-weight="700">Python</tspan>
-            <tspan class="muted"> 3.5%</tspan>
-          </text>
-        </g>
-        <g transform="translate(444, 26)">
           <circle cx="5" cy="-4" r="4" fill="#e5c07b"/>
           <text x="14" y="0" class="mono" style="font-size:12px;">
             <tspan class="val" font-weight="700">JavaScript</tspan>
-            <tspan class="muted"> 2.0%</tspan>
+            <tspan class="muted"> 3.8%</tspan>
+          </text>
+        </g>
+        <g transform="translate(444, 26)">
+          <circle cx="5" cy="-4" r="4" fill="#3fb950"/>
+          <text x="14" y="0" class="mono" style="font-size:12px;">
+            <tspan class="val" font-weight="700">Python</tspan>
+            <tspan class="muted"> 3.4%</tspan>
           </text>
         </g>
   </g>
