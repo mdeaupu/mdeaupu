@@ -2,15 +2,21 @@ name: Update Terminal Profile Cards
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Setiap hari jam 07:00 WIB (00:00 UTC)
+    - cron: '17 1 * * *'
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - 'terminal/config.json'
       - 'terminal/generate.mjs'
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-terminal-cards
+  cancel-in-progress: false
 
 jobs:
   build-cards:
