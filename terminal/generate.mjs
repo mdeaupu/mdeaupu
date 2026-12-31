@@ -167,7 +167,7 @@ function buildHeroSVG({ languages, updatedAt, latestPushIso }) {
   const avatarUri = loadAvatarDataUri();
   const nowBuilding =
     config.nowBuilding ||
-    "mishel — AI coding agent CLI w/ Docker sandbox & diff approval";
+    "mishel — Uncensored LLM (QLoRA SFT) & comparison studio";
   const hasLangs = languages.length > 0;
   const footerDividerY = hasLangs ? 328 : 256;
   const nowBuildingY = hasLangs ? 354 : 282;
