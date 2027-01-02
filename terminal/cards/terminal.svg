@@ -1,5 +1,5 @@
 <svg width="820" height="380" viewBox="0 0 820 380" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- latest-push: 2027-01-01T07:59:15Z -->
+  <!-- latest-push: 2027-01-02T03:07:04Z -->
   <style>
     .bg { fill: #0d1117; }
     .bar { fill: #161b22; }
@@ -49,7 +49,7 @@
 
   <g transform="translate(262, 68)" class="mono">
     <text y="0" class="olive" style="font-size:11.5px;"><tspan class="pulse">●</tspan> [OPEN TO WORK]</text>
-    <text x="520" y="0" text-anchor="end" class="muted" style="font-size:10.5px;">last sync: 2027-01-01</text>
+    <text x="520" y="0" text-anchor="end" class="muted" style="font-size:10.5px;">last sync: 2027-01-02</text>
     <line x1="0" y1="14" x2="520" y2="14" stroke="#30363d" stroke-width="1"/>
     
     <text y="44" class="mono">
@@ -65,7 +65,7 @@
     <text y="96" class="mono">
       <tspan x="0" class="key">Languages</tspan>
       <tspan x="90" class="muted">:</tspan>
-      <tspan x="104" class="val">TypeScript · PHP · Go · C++ · Python</tspan>
+      <tspan x="104" class="val">PHP · TypeScript · Go · C++ · Python</tspan>
     </text>
     <text y="122" class="mono">
       <tspan x="0" class="key">Status</tspan>
@@ -74,8 +74,8 @@
     </text>
 
     <g transform="translate(0, 146)">
-      <rect x="0" y="0" width="24" height="12" rx="3" fill="#58a6ff"/>
-      <rect x="32" y="0" width="24" height="12" rx="3" fill="#bc8cff"/>
+      <rect x="0" y="0" width="24" height="12" rx="3" fill="#bc8cff"/>
+      <rect x="32" y="0" width="24" height="12" rx="3" fill="#58a6ff"/>
       <rect x="64" y="0" width="24" height="12" rx="3" fill="#56b6c2"/>
       <rect x="96" y="0" width="24" height="12" rx="3" fill="#e06c75"/>
       <rect x="128" y="0" width="24" height="12" rx="3" fill="#3fb950"/>
@@ -89,41 +89,41 @@
       <rect x="0" y="0" width="744" height="8" rx="4"/>
     </clipPath>
     <rect x="0" y="0" width="744" height="8" rx="4" fill="#161b22"/>
-    <g clip-path="url(#lang-clip)"><rect x="0.0" y="0" width="302.8" height="8" fill="#58a6ff"/><rect x="302.8" y="0" width="217.2" height="8" fill="#bc8cff"/><rect x="520.1" y="0" width="107.9" height="8" fill="#56b6c2"/><rect x="627.9" y="0" width="79.6" height="8" fill="#e06c75"/><rect x="707.5" y="0" width="36.5" height="8" fill="#3fb950"/></g>
+    <g clip-path="url(#lang-clip)"><rect x="0.0" y="0" width="299.8" height="8" fill="#bc8cff"/><rect x="299.8" y="0" width="254.4" height="8" fill="#58a6ff"/><rect x="554.3" y="0" width="90.8" height="8" fill="#56b6c2"/><rect x="645.0" y="0" width="67.0" height="8" fill="#e06c75"/><rect x="712.0" y="0" width="31.2" height="8" fill="#3fb950"/></g>
     
         <g transform="translate(0.0, 26)">
-          <circle cx="5" cy="-4" r="4" fill="#58a6ff"/>
-          <text x="14" y="0" class="mono" style="font-size:12px;">
-            <tspan class="val" font-weight="700">TypeScript</tspan>
-            <tspan class="muted"> 40.7%</tspan>
-          </text>
-        </g>
-        <g transform="translate(202.3, 26)">
           <circle cx="5" cy="-4" r="4" fill="#bc8cff"/>
           <text x="14" y="0" class="mono" style="font-size:12px;">
             <tspan class="val" font-weight="700">PHP</tspan>
-            <tspan class="muted"> 29.2%</tspan>
+            <tspan class="muted"> 40.3%</tspan>
           </text>
         </g>
-        <g transform="translate(354.2, 26)">
+        <g transform="translate(153.7, 26)">
+          <circle cx="5" cy="-4" r="4" fill="#58a6ff"/>
+          <text x="14" y="0" class="mono" style="font-size:12px;">
+            <tspan class="val" font-weight="700">TypeScript</tspan>
+            <tspan class="muted"> 34.2%</tspan>
+          </text>
+        </g>
+        <g transform="translate(357.8, 26)">
           <circle cx="5" cy="-4" r="4" fill="#56b6c2"/>
           <text x="14" y="0" class="mono" style="font-size:12px;">
             <tspan class="val" font-weight="700">Go</tspan>
-            <tspan class="muted"> 14.5%</tspan>
+            <tspan class="muted"> 12.2%</tspan>
           </text>
         </g>
-        <g transform="translate(498.9, 26)">
+        <g transform="translate(504.3, 26)">
           <circle cx="5" cy="-4" r="4" fill="#e06c75"/>
           <text x="14" y="0" class="mono" style="font-size:12px;">
             <tspan class="val" font-weight="700">C++</tspan>
-            <tspan class="muted"> 10.7%</tspan>
+            <tspan class="muted"> 9.0%</tspan>
           </text>
         </g>
         <g transform="translate(650.8, 26)">
           <circle cx="5" cy="-4" r="4" fill="#3fb950"/>
           <text x="14" y="0" class="mono" style="font-size:12px;">
             <tspan class="val" font-weight="700">Python</tspan>
-            <tspan class="muted"> 4.9%</tspan>
+            <tspan class="muted"> 4.2%</tspan>
           </text>
         </g>
   </g>
